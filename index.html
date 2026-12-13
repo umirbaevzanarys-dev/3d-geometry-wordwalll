@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D геометрия: Wordwall ойындары</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f6ff,#0b1230);--ink:light-dark(#0c1638,#eef2ff);--hero:#1846d8;--card:light-dark(#fff,#16204a);--muted:light-dark(#4a5578,#aab4d8)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{background:var(--hero);color:#fff;padding:36px 20px 64px;position:relative;overflow:hidden}
+.in{max-width:1100px;margin:0 auto}
+header h1{font-size:clamp(30px,6vw,50px);line-height:1.05;margin:0 0 12px;font-weight:900;max-width:16ch}
+header p{margin:0;max-width:52ch;color:#dbe4ff}
+.shapes{position:absolute;right:-20px;top:10px;width:min(46vw,380px);opacity:.95}
+@media(max-width:640px){.shapes{opacity:.25;width:70vw}}
+main{max-width:1100px;margin:-36px auto 0;padding:0 16px 40px;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));position:relative}
+.g{background:var(--card);border-radius:20px;padding:22px;box-shadow:0 10px 30px rgba(12,22,56,.12);display:flex;flex-direction:column;gap:10px}
+.g svg{width:100%;height:150px}
+.g h2{margin:0;font-size:26px;line-height:1.1;font-weight:900}
+.g p{margin:0;color:var(--muted);flex:1}
+.g a{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+.n{font-size:14px;font-weight:800;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>Геометриялық ұғымдар және 3D модельдер</h1>
+<p>Кеңістіктік фигураларды ойын арқылы қайталайық. Төмендегі үш ойынның бірін таңдап, батырманы басыңыз.</p>
+</div>
+<svg class="shapes" viewBox="0 0 380 260" aria-hidden="true"><g stroke="#fff" stroke-width="3" stroke-linejoin="round"><polygon points="40,90 110,60 180,90 110,120" fill="#6f8cff"/><polygon points="40,90 110,120 110,200 40,170" fill="#3a5df0"/><polygon points="110,120 180,90 180,170 110,200" fill="#2a49c9"/><polygon points="270,20 330,150 210,150" fill="#ffcf3f"/><polygon points="270,20 330,150 290,175" fill="#f2a900"/><ellipse cx="290" cy="215" rx="55" ry="16" fill="#ff7a59"/><path d="M235 215 V170 A55 16 0 0 1 345 170 V215" fill="#ff9a7f"/><ellipse cx="290" cy="170" rx="55" ry="16" fill="#ffb9a6"/><circle cx="175" cy="210" r="36" fill="#5fd3a6"/><ellipse cx="175" cy="210" rx="36" ry="11" fill="none"/></g></svg>
+</header>
+<main>
+<section class="g">
+<svg viewBox="0 0 300 150" aria-hidden="true"><rect x="40" y="18" width="220" height="114" rx="16" fill="#1846d8"/><text x="150" y="70" fill="#fff" font-size="40" font-weight="900" text-anchor="middle" font-family="Nunito,sans-serif">?</text><rect x="62" y="92" width="80" height="24" rx="8" fill="#ffcf3f"/><rect x="158" y="92" width="80" height="24" rx="8" fill="#5fd3a6"/></svg>
+<span class="n">1-ойын</span>
+<h2>Викторина</h2>
+<p>10 сұрақ: кубтың қырлары, Эйлер формуласы, фигуралардың жазбасы, GeoGebra 3D және AR.</p>
+<a href="https://wordwall.net/resource/126018633" style="background:#1846d8">Ойнау →</a>
+</section>
+<section class="g">
+<svg viewBox="0 0 300 150" aria-hidden="true"><g transform="translate(150 78)"><circle r="64" fill="#fff" stroke="#0c1638" stroke-width="3"/><path d="M0 0 L0 -64 A64 64 0 0 1 55 -32Z" fill="#ff7a59"/><path d="M0 0 L55 -32 A64 64 0 0 1 55 32Z" fill="#ffcf3f"/><path d="M0 0 L55 32 A64 64 0 0 1 0 64Z" fill="#5fd3a6"/><path d="M0 0 L0 64 A64 64 0 0 1 -55 32Z" fill="#6f8cff"/><path d="M0 0 L-55 32 A64 64 0 0 1 -55 -32Z" fill="#ff9a7f"/><path d="M0 0 L-55 -32 A64 64 0 0 1 0 -64Z" fill="#1846d8"/><circle r="10" fill="#0c1638"/></g><path d="M150 4 l-10 -2 l10 18 l10 -18z" fill="#0c1638"/></svg>
+<span class="n">2-ойын</span>
+<h2>Фортуна дөңгелегі</h2>
+<p>Дөңгелекті айналдырып, түскен тапсырманы орындаңыз: 12 сұрақ пен ойлау тапсырмасы.</p>
+<a href="https://wordwall.net/resource/126018674" style="background:#e85a38">Айналдыру →</a>
+</section>
+<section class="g">
+<svg viewBox="0 0 300 150" aria-hidden="true"><g font-family="Nunito,sans-serif" font-weight="800" font-size="16"><rect x="20" y="20" width="100" height="40" rx="10" fill="#5fd3a6"/><text x="70" y="46" text-anchor="middle" fill="#0c1638">Куб</text><rect x="20" y="90" width="100" height="40" rx="10" fill="#ffcf3f"/><text x="70" y="116" text-anchor="middle" fill="#0c1638">Конус</text></g><path d="M124 40 C180 40 170 110 214 110" stroke="#0c1638" stroke-width="3" fill="none" stroke-dasharray="6 6"/><path d="M124 110 C180 110 170 40 214 40" stroke="#0c1638" stroke-width="3" fill="none" stroke-dasharray="6 6"/><g stroke="#0c1638" stroke-width="2"><polygon points="220,40 245,28 270,40 245,52" fill="#6f8cff"/><polygon points="220,40 245,52 245,74 220,62" fill="#3a5df0"/><polygon points="245,52 270,40 270,62 245,74" fill="#2a49c9"/><polygon points="245,84 270,134 220,134" fill="#ffcf3f"/></g></svg>
+<span class="n">3-ойын</span>
+<h2>Сәйкестендіру</h2>
+<p>8 ұғымды анықтамасымен сәйкестендіріңіз: куб, призма, пирамида, цилиндр, конус, шар және т.б.</p>
+<a href="https://wordwall.net/resource/126018750" style="background:#0f8f66">Бастау →</a>
+</section>
+</main>
+</body>
+</html>
